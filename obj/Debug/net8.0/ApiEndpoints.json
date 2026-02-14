@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "SecureMail.Api.Controllers.EmailScanController",
+    "Method": "Scan",
+    "RelativePath": "api/EmailScan/scan",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "SecureMail.Api.Models.EmailMetadata",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SecureMail.Api.Models.RiskScanResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
